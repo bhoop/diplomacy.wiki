@@ -1,5 +1,6 @@
 
     {
+       title: Classic Diplomacy
        width: 1000
        height: 1000
        players: [england, france, ...]
