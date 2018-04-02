@@ -3,11 +3,13 @@
        title: Classic Diplomacy
        width: 1000
        height: 1000
-       players: [
+       teams: [
           {
              id: germany
              name: Germany
              adjective: German
+             color: #505050
+             border: x1 y1 x2 y2 ...
           }
           ...
        ]
@@ -21,7 +23,7 @@
           {
              id: Kie
              title: Kiel
-             region: germany
+             type: land | ocean
              border: x1 y1 x2 y2 ...
              coasts: [
                 {
@@ -31,7 +33,7 @@
                 }
              ]
              canal: x1 y1 x2 y2 ...
-             supplyCoord: [x, y]
+             isSupply: true
              spawnCoord: [x, y]
              labelCoord: [x, y]
           }
